@@ -1,5 +1,5 @@
 1. Install theme modifier from: https://github.com/Lacro59/playnite-thememodifier-plugin
-2. Open `Settings` -> `Plugins` -> `Edit Constants`. You should see this window where you can edit the theme settings
+2. Open `Settings` -> `Plugins` -> `ThemeModifier` -> `Edit Constants`. You should see this window where you can edit the theme settings
 
 ![](https://i.imgur.com/gougfzH.png)
 
